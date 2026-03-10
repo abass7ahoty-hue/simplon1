@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L'Écosystème de la Donnée</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="report-container">
+        <header>
+            <h1>Collecte, nettoyage & analyse de données Dataset</h1>
+        </header>
+
+        <section class="content-block">
+            <h2>Introduction</h2>
+            <p>Dans le paysage technologique actuel, la donnée est devenue le socle sur lequel reposent l'innovation et la performance. Cependant, posséder une masse de données est inutile si l'on ne sait pas l'exploiter. Ce processus de transformation repose sur un cycle rigoureux : la <strong>collecte</strong>, le <strong>nettoyage</strong> et l'<strong>analyse</strong>. Cette chaîne de valeur ne se contente pas de déplacer des chiffres ; elle raffine l'information pour garantir la fiabilité des systèmes, éviter les biais de décision et permettre une interaction fluide entre l'humain et la machine via les langages de programmation.</p>
+        </section>
+
+        <section class="content-block">
+            <h2>I. La Collecte : Le Défi de l’Ingestion et de la Qualité Initiale</h2>
+            <p>La collecte est la porte d'entrée de toute intelligence. Elle définit la limite supérieure de la qualité du projet final.</p>
+            
+            <h3>1. Stratégies de sourcing et automatisation</h3>
+            <p>La récupération des données ne s'improvise pas. Que ce soit par le <strong>Web Scraping</strong>, les <strong>API REST</strong> ou l'extraction de bases de données <strong>SQL</strong>, l'enjeu est de construire des pipelines automatisés (via des outils comme Apache Kafka ou Airflow) capables de gérer des flux hétérogènes vers un Data Lake.</p>
+            
+            
+
+            <h3>2. Le piège du "GIGO" et la responsabilité éthique</h3>
+            <p>Le principe <strong>GIGO (Garbage In, Garbage Out)</strong> rappelle que si la donnée d'entrée est corrompue, la sortie le sera aussi. Un développeur doit veiller au <strong>biais de sélection</strong> et au respect du <strong>RGPD</strong>. Une collecte réussie est représentative, éthique et techniquement stable.</p>
+        </section>
+
+        <section class="content-block">
+            <h2>II. Le Nettoyage : La Forge de la Fiabilité Technique</h2>
+            <p>Le nettoyage, ou <strong>Data Wrangling</strong>, est l'étape pivot où la donnée devient "propre" et compréhensible pour les algorithmes.</p>
+
+            <h3>1. Traitement des anomalies et intégrité des données</h3>
+            <p>Nettoyer consiste à arbitrer face à l'imparfait : pratiquer l'<strong>imputation</strong> pour les valeurs manquantes, supprimer les doublons et détecter les <strong>outliers</strong> (valeurs aberrantes). Des outils comme <em>Great Expectations</em> permettent de valider automatiquement ces règles métier.</p>
+            
+            
+
+            <h3>2. Normalisation et préparation au langage machine</h3>
+            <p>Pour que Python ou JavaScript manipule les données, elles doivent être uniformisées (One-Hot Encoding, Regex). C'est ici que l'on prépare le "mapping" vers les structures de données (Objets, DataFrames) utilisées en mémoire vive.</p>
+        </section>
+
+        <section class="content-block">
+            <h2>III. L'Analyse et l'Interaction : La Métamorphose en Insight</h2>
+            <p>L'étape finale donne un sens aux efforts précédents en transformant les tableaux de chiffres en décisions concrètes.</p>
+
+            <h3>1. Analyse Exploratoire (EDA) et visualisation</h3>
+            <p>Grâce à la <strong>Dataviz</strong> (Power BI, Seaborn), on identifie les tendances. L'enjeu est de distinguer la <strong>corrélation de la causalité</strong> pour éviter les conclusions hâtives. L'analyse doit expliquer le "pourquoi" via des outils d'interprétabilité.</p>
+            
+            
+
+            <h3>2. Interaction fluide via les langages et les ORM</h3>
+            <p>Le lien entre la donnée et l'utilisateur final passe par les <strong>ORM</strong> (comme SQLAlchemy ou Prisma). Ils servent de pont entre le stockage physique et la logique métier, permettant d'intégrer l'intelligence directement dans l'interface utilisateur, comme pour le suivi des stocks ou la gestion des risques.</p>
+        </section>
+
+        <section class="content-block">
+            <h2>Conclusion</h2>
+            <p>La maîtrise du cycle de la donnée est ce qui sépare un simple programme d'une solution d'intelligence véritable. En comprenant les interactions profondes entre le code et la donnée, le développeur devient un architecte de la connaissance. Dans un monde saturé d'informations, la capacité à extraire la vérité des chiffres est la compétence technique la plus cruciale.</p>
+        </section>
+
+        <footer>
+            <p>© 2026 - Expertise en Science des Données & Développement</p>
+        </footer>
+    </main>
+
+</body>
+</html>
